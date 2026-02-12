@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    /* Full Background Image */
+    background: url('contact.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Home Button */
+.home-btn {
+    position: fixed; /* Fixed in top-right corner */
+    top: 20px;
+    right: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #FF7E5F, #FFB88C, #FFD194); /* Attractive gradient */
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    z-index: 1000; /* Stays above other elements */
+}
+
+.home-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+/* Transparent Contact Card */
+.contact-card {
+    background: rgba(255,255,255,0.6); /* Slightly white transparent card for contrast */
+    padding: 50px;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 500px;
+    backdrop-filter: blur(5px); /* Slight blur to make text pop */
+}
+
+/* Title */
+.title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #000000; /* Black text */
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* Contact List */
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Icon Style */
+.contact-item i {
+    font-size: 1.5rem;
+    color: #000000; /* Black icons */
+    width: 30px;
+    text-align: center;
+}
+
+/* Headings */
+.details h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #000000; /* Black headings */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+/* Paragraph Text */
+.details p {
+    font-size: 1.1rem;
+    color: #000000; /* Black text */
+}
+
+/* Divider Line */
+.line {
+    border: 0;
+    border-top: 1px solid rgba(0,0,0,0.3); /* Light black line */
+    margin: 10px 0;
+}
+
+/* Instagram Button */
+.instagram {
+    text-align: center;
+    display: block;
+}
+
+.instagram h3 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    color: #000000; /* Black heading */
+}
+
+.insta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    background: #FF4B2B; /* Orange-red button for contrast */
+    color: white; /* Button text stays white */
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.insta-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(255,75,43,0.5);
+}

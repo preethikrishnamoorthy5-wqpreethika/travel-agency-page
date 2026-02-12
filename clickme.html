@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DETAILS - Travels By Preethika</title>
+    <link rel="stylesheet" href="clickme.css">
+</head>
+<body>
+
+    <!-- Home Button -->
+    <a href="home.html" class="home-btn">Home</a>
+
+    <div class="form-card">
+        <h1 class="title">Booking Details</h1>
+        <form>
+            <label for="username">NAME:</label>
+            <input type="text" id="username" name="fname" required>
+
+            <label for="address">ADDRESS:</label>
+            <input type="text" id="address" rows="4" cols="30" required>
+
+            <label for="destination">DESTINATION:</label>
+            <input type="text" id="destination" name="destination" required>
+
+            <label for="mobile">MOBILE NUMBER:</label>
+            <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" maxlength="10" required>
+
+            <label for="startdate">START DATE:</label>
+            <input type="date" id="startdate" name="startdate">
+
+            <label for="enddate">END DATE:</label>
+            <input type="date" id="enddate" name="enddate">
+
+            <label for="package">PACKAGE TYPE:</label>
+            <select id="package" name="package">
+                <option value="">Select Package</option>
+                <option value="basic">Basic</option>
+                <option value="premium">Premium</option>
+                <option value="luxury">Luxury</option>
+            </select>
+
+            <div class="form-buttons">
+                <input type="submit" value="SUBMIT">
+                <input type="reset" value="RESET" onclick="return confirm('Are you sure you want to clear the form?')">
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    /* 🔥 Background image instead of gradient */
+    background: url("back.jpg") no-repeat center center fixed;
+    background-size: cover;  /* cover the entire viewport */
+    
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;   /* prevents page scroll */
+}
+
+/* Home Button */
+.home-btn {
+    position: fixed; /* Fixed in top-right corner */
+    top: 20px;
+    right: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #FF7E5F, #FFB88C, #FFD194);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    z-index: 1000; /* stays above form */
+}
+
+.home-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+/* Form Styling */
+form {
+    width: 320px;
+    height: 450px;      /* fixed height */
+    overflow-y: auto;   /* internal scroll only */
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.9); /* slightly transparent so background shows */
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Label Styling */
+label {
+    display: inline-block;      /* important */
+    background: #eeeeee;        /* grey background */
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+/* Input & Select Styling */
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 15px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+input:focus, select:focus {
+    border-color: #4e73df;
+    outline: none;
+    box-shadow: 0 0 5px rgba(78,115,223,0.5);
+}
+
+/* Submit Button */
+input[type="submit"] {
+    background-color: #4e73df;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover {
+    background-color: #2e59d9;
+}
+
+/* Reset Button */
+input[type="reset"] {
+    background-color: #858796;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+input[type="reset"]:hover {
+    background-color: #60616f;
+}
